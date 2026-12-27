@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FINCHER_ARCHIVE.EXE — Фильмография Дэвида Финчера</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-ticker">
+      <div class="ticker-track">
+        <span
+          >[ SYSTEM: FINCHER_DB v2.0 ] // STATUS: ARCHIVE_LOADED // DIRECTOR:
+          DAVID FINCHER (1962) // GENRE: NEO-NOIR / THRILLER //
+        </span>
+        <span
+          >[ SYSTEM: FINCHER_DB v2.0 ] // STATUS: ARCHIVE_LOADED // DIRECTOR:
+          DAVID FINCHER (1962) // GENRE: NEO-NOIR / THRILLER //
+        </span>
+      </div>
+    </div>
+
+    <div class="page-wrapper">
+      <aside class="side-column">
+        <div class="win-box">
+          <div class="win-bar">
+            <span class="win-title">timeline.log</span>
+            <span class="win-controls">[_] [□] [X]</span>
+          </div>
+          <div class="win-body">
+            <div class="log-entry">
+              <span class="red-label">&gt; 1980-е:</span>
+              <p>
+                Реклама и клипы (Мадонна, Джордж Майкл, Aerosmith). Выработка
+                клипового ритма и перфекционизма.
+              </p>
+            </div>
+            <div class="log-entry">
+              <span class="red-label">&gt; 1990-е:</span>
+              <p>
+                Дебют в кино («Чужой 3») и мировой прорыв: «Семь» (1995), «Игра»
+                (1997), «Бойцовский клуб» (1999).
+              </p>
+            </div>
+            <div class="log-entry">
+              <span class="red-label">&gt; 2000-е:</span>
+              <p>
+                Смена жанров: «Комната страха» (2002), «Зодиак» (2007),
+                «Загадочная история Бенджамина Баттона» (2008).
+              </p>
+            </div>
+            <div class="log-entry">
+              <span class="red-label">&gt; 2010–2020-е:</span>
+              <p>
+                Цифровая эпоха и Netflix: «Социальная сеть» (2010),
+                «Исчезнувшая» (2014), «Манк» (2020), «Убийца» (2023).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="win-box">
+          <div class="win-bar">
+            <span class="win-title">style_core.sys</span>
+            <span class="win-controls">[_] [□] [X]</span>
+          </div>
+          <div class="win-body">
+            <ul class="retro-list">
+              <li>
+                <span class="red-label">&gt; Свет и цвет:</span> холодный
+                неонуар, зелёные и янтарные тени.
+              </li>
+              <li>
+                <span class="red-label">&gt; Камера:</span> математически точное
+                движение за героем.
+              </li>
+              <li>
+                <span class="red-label">&gt; Дубли:</span> до 50–100 дублей ради
+                живой интонации.
+              </li>
+              <li>
+                <span class="red-label">&gt; Темы:</span> тёмные стороны психики
+                и влияние технологий.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <main class="center-column">
+        <header class="dossier-header">
+          <div class="dossier-avatar">
+            <div class="dossier-avatar">
+              <img src="media/fincher.jpg" alt="Дэвид Финчер" class="avatar-img" />
+            </div>
+          </div>
+          <div class="dossier-title-block">
+            <h1 class="main-title">
+              SUBJECT: <span class="highlight">DAVID FINCHER</span
+              ><span class="cursor">_</span>
+            </h1>
+            <p class="sub-quote">
+              архитектура психологического напряжения // архив 1992–2023
+            </p>
+          </div>
+        </header>
+
+        <section class="dossier-meta">
+          <div class="meta-row">
+            <span class="meta-key">subject:</span>
+            <span class="meta-val">David Andrew Leo Fincher</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">role:</span>
+            <span class="meta-val">film director / producer</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">visual:</span>
+            <span class="meta-val">neo-noir / cold palette / precision</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">status:</span>
+            <span class="meta-val"
+              ><span class="status-dot"></span> ARCHIVE ONLINE / 9 KEY
+              FILMS</span
+            >
+            <span class="meta-tag">[INFO_PROJECT]</span>
+          </div>
+        </section>
+
+        <section class="catalog-section">
+          <div class="section-header">
+            <span class="red-heading">database // фильмография:</span>
+          </div>
+
+          <div class="controls">
+            <input
+              type="text"
+              id="searchInput"
+              class="retro-input"
+              placeholder="&gt; поиск по названию..."
+            />
+            <div class="filters" id="eraFilters">
+              <button class="retro-btn active" data-era="all">[ все ]</button>
+              <button class="retro-btn" data-era="1990">[ 1990-е ]</button>
+              <button class="retro-btn" data-era="2000">[ 2000-е ]</button>
+              <button class="retro-btn" data-era="2010">[ 2010-е ]</button>
+              <button class="retro-btn" data-era="2020">[ 2020-е ]</button>
+            </div>
+          </div>
+
+          <div class="films-grid" id="filmsGrid"></div>
+        </section>
+
+        <footer class="dossier-footer">
+          <span>&gt; проект по информатике</span>
+          <span class="footer-right">html5 + css3 + js // 2026</span>
+        </footer>
+      </main>
+    </div>
+
+    <div class="modal" id="filmModal">
+      <div class="win-box modal-win">
+        <div class="win-bar">
+          <span class="win-title">film_analysis.txt</span>
+          <button class="win-close-btn" id="closeModal">[X]</button>
+        </div>
+        <div class="win-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
